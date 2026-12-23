@@ -28,7 +28,7 @@
 ## 兼容性
 
 - 面向 DeepSeek Harness 桌面版 / Web 界面的左侧边栏。
-- 插件通过 DSH 客户端的 sidebar 扩展点注入，不依赖官方内部私有 API 之外的额外包。
+- 纯客户端插件，无运行时依赖、无需构建；通过 DSH 的 sidebar 扩展点注入。
 - 当 DSH 侧边栏结构调整导致标题行或列表节点找不到时，插件会安静退出该区域的增强，不影响 DSH 本身使用。
 
 ## 安装
@@ -62,6 +62,16 @@ dsh plugin --profile desktop remove dsh-collapsible-panels
 - `index.js`：DSH 宿主端入口占位。
 - `cordis.patch.yml`：DSH bundle 补丁声明。
 - `package.json`：通过 `dsh.bundle` 与 `dsh.client` 声明可安装的 DSH 插件。
+
+## English
+
+A small client-side plugin for DeepSeek Harness: it adds collapsible sections to the sidebar's top function list (功能栏) and workspace tree (工作区). Each section's open/closed state is saved in `localStorage`; the narrow icon-only sidebar is left untouched. No runtime dependencies, no network access, no build step.
+
+```bash
+dsh plugin --profile desktop add github:Trajan-by/dsh-collapsible-panels
+```
+
+Refresh the UI or restart DSH after installing.
 
 ## License
 

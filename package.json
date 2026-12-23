@@ -1,6 +1,6 @@
 {
   "name": "dsh-collapsible-panels",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Collapsible function panel list and workspace section in the DSH sidebar",
   "type": "module",
   "main": "index.js",

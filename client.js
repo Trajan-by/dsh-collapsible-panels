@@ -6,9 +6,8 @@
  * 2. Adds a fold toggle to the "工作区 / Workspaces" section header so the
  *    whole workspace/session list below it can be folded away.
  *
- * 1. Clicking toggles the panel list. 2. Clicking the chevron in the existing
- * "工作区" header toggles the workspace list (and its search/add actions).
- * Both open/closed states are remembered in localStorage.
+ * Both open/closed states are remembered in localStorage. All work is done in
+ * the browser client; no host-side state or network access is involved.
  */
 window.__ModuleLoader__.load({
   id: 'dsh-collapsible-panels',
@@ -240,6 +239,7 @@ button[${WS_TOGGLE_ATTR}] svg {
       }
       const tip = workspaceHint(workspaceCollapsed);
       if (toggle.getAttribute('title') !== tip) toggle.setAttribute('title', tip);
+      if (toggle.getAttribute('aria-label') !== tip) toggle.setAttribute('aria-label', tip);
     }
 
     function onWorkspaceToggleClick(event) {
