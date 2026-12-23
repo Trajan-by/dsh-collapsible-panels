@@ -1,0 +1,48 @@
+{
+  "name": "dsh-collapsible-panels",
+  "version": "0.2.0",
+  "description": "Collapsible function panel list and workspace section in the DSH sidebar",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek-harness",
+    "sidebar",
+    "collapsible"
+  ],
+  "license": "MIT",
+  "author": "Trajan-by",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Trajan-by/dsh-collapsible-panels.git"
+  },
+  "homepage": "https://github.com/Trajan-by/dsh-collapsible-panels#readme",
+  "bugs": {
+    "url": "https://github.com/Trajan-by/dsh-collapsible-panels/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}
