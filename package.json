@@ -1,6 +1,6 @@
 {
   "name": "dsh-collapsible-panels",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Collapsible function panel list and workspace section in the DSH sidebar",
   "type": "module",
   "main": "index.js",
@@ -17,12 +17,17 @@
     "README.md",
     "LICENSE"
   ],
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check index.js && node --check client.js && node --test"
+  },
   "keywords": [
     "dsh-plugin",
     "dsh",
     "deepseek-harness",
     "sidebar",
-    "collapsible"
+    "collapsible",
+    "ui"
   ],
   "license": "MIT",
   "author": "Trajan-by",

@@ -1,0 +1,68 @@
+name: 问题反馈 / Bug report
+description: 报告插件在 DSH 中不工作或表现异常
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请先搜索已有 issue，避免重复。
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 发生了什么
+      description: 描述你看到的异常，以及你期望的行为。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开……
+        2. 点击……
+        3. 看到……
+    validations:
+      required: true
+  - type: input
+    id: dsh-version
+    attributes:
+      label: DSH 版本
+      placeholder: 例如 0.2.x / desktop build
+    validations:
+      required: true
+  - type: input
+    id: plugin-version
+    attributes:
+      label: 插件版本
+      placeholder: 例如 0.2.2
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: 运行环境
+      options:
+        - DSH Desktop (Windows)
+        - DSH Desktop (macOS)
+        - DSH Desktop (Linux)
+        - dsh web
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 截图 / 日志 / 补充信息
+      description: 可直接拖入图片；请先隐去会话名、路径等隐私信息。
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 确认
+      options:
+        - label: 我已经搜索过现有 issue，没有找到相同问题。
+          required: true
+        - label: 我已经刷新界面或重启过 DSH 再复现。
+          required: false
